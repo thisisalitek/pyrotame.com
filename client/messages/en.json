@@ -1,0 +1,38 @@
+{
+  "navigation": {
+    "home": "Home",
+    "products": "Products",
+    "technology": "Technology",
+    "applications": "Applications",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Pyrotame",
+    "subtitle": "Fire-Resistant Paint Technology",
+    "description": "Revolutionary graphene-based fire-resistant coating technology that protects surfaces from extreme heat and flames."
+  },
+  "features": {
+    "technology": {
+      "title": "Technology",
+      "description": "Revolutionary graphene-based fire-resistant coating technology."
+    },
+    "products": {
+      "title": "Products",
+      "description": "Discover our range of fire-resistant paint solutions."
+    },
+    "applications": {
+      "title": "Applications",
+      "description": "Learn about various applications and use cases."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch with our team for more information."
+    }
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us"
+  }
+}
