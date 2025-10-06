@@ -1,0 +1,556 @@
+{
+  "navigation": {
+    "home": "Home",
+    "products": "Products",
+    "technology": "Technology",
+    "applications": "Applications",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Pyrotame",
+    "subtitle": "Fire-Resistant Paint Technology",
+    "description": "Revolutionary graphene-based fire-resistant coating technology that protects surfaces from extreme heat and flames.",
+    "viewProducts": "View Products",
+    "learnTechnology": "Learn About Technology"
+  },
+  "features": {
+    "title": "Why Choose Pyrotame?",
+    "subtitle": "Advanced fire protection with cutting-edge graphene technology",
+    "technology": {
+      "title": "Advanced Technology",
+      "description": "Revolutionary graphene-based fire-resistant coating technology.",
+      "link": "Learn More"
+    },
+    "products": {
+      "title": "Quality Products",
+      "description": "Discover our range of fire-resistant paint solutions.",
+      "link": "View Products"
+    },
+    "applications": {
+      "title": "Wide Applications",
+      "description": "Learn about various applications and use cases.",
+      "link": "Explore Applications"
+    },
+    "contact": {
+      "title": "Expert Support",
+      "description": "Get in touch with our team for more information.",
+      "link": "Contact Us"
+    }
+  },
+  "video": {
+    "title": "See Pyrotame in Action",
+    "description": "Watch our demonstration videos showcasing the effectiveness of our fire-resistant paint technology.",
+    "browserNotSupported": "Your browser does not support the video tag.",
+    "sections": {
+      "demonstrations": "Fire Resistance Demonstrations",
+      "applications": "Real-World Applications"
+    },
+    "demonstrations": {
+      "cardboard": {
+        "title": "Cardboard Protection Test",
+        "description": "Fireproof paint application on cardboard boxes"
+      },
+      "steel": {
+        "title": "Steel Plate Protection",
+        "description": "Fireproof paint application on steel surfaces"
+      },
+      "aluminum": {
+        "title": "Aluminium Protection",
+        "description": "Pyrotame paint application on aluminium surfaces"
+      },
+      "aluminumAdvanced": {
+        "title": "Advanced Aluminium Test",
+        "description": "Extended Pyrotame paint application on aluminium plate"
+      }
+    },
+    "applications": {
+      "industrial": {
+        "title": "Industrial Applications",
+        "description": "Chemical plants and manufacturing facilities"
+      },
+      "residential": {
+        "title": "Residential Protection",
+        "description": "Home safety and family protection"
+      },
+      "commercial": {
+        "title": "Commercial Buildings",
+        "description": "Office complexes and retail spaces"
+      },
+      "infrastructure": {
+        "title": "Infrastructure Projects",
+        "description": "Tunnels, bridges, and public buildings"
+      }
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Professional fire-resistant paint solutions for every need",
+    "fr100": {
+      "name": "FR-100 Basic",
+      "description": "Entry-level fire-resistant coating for basic protection",
+      "price": "Starting at $49",
+      "features": [
+        "2-hour fire resistance",
+        "Easy application",
+        "Indoor use",
+        "Basic coverage"
+      ]
+    },
+    "fr200": {
+      "name": "FR-200 Pro",
+      "description": "Professional-grade protection with enhanced durability",
+      "price": "Starting at $89",
+      "features": [
+        "4-hour fire resistance",
+        "Weather resistant",
+        "Indoor/outdoor use",
+        "Extended coverage"
+      ]
+    },
+    "fr300": {
+      "name": "FR-300 Industrial",
+      "description": "Maximum protection for industrial environments",
+      "price": "Starting at $149",
+      "features": [
+        "6-hour fire resistance",
+        "Chemical resistant",
+        "Extreme conditions",
+        "Maximum coverage"
+      ]
+    },
+    "getQuote": "Get Quote",
+    "learnMore": "Learn More"
+  },
+  "technology": {
+    "title": "Technology",
+    "subtitle": "Revolutionary fire-resistant coating technology powered by graphene - the wonder material of the 21st century.",
+    "header": {
+      "title": "Graphene Technology",
+      "description": "Revolutionary fire-resistant coating technology powered by graphene - the wonder material of the 21st century."
+    },
+    "graphene": {
+      "title": "What is Graphene?",
+      "description": "Graphene is a single layer of carbon atoms arranged in a hexagonal lattice. It's the thinnest material known to mankind, yet it's 200 times stronger than steel and conducts heat and electricity better than any other material.",
+      "properties": {
+        "title": "Graphene Properties",
+        "strength": "200x stronger than steel",
+        "conductivity": "Superior thermal conductivity",
+        "thickness": "Single atom thickness",
+        "list": {
+          "0": "Exceptional thermal resistance",
+          "1": "Outstanding mechanical strength",
+          "2": "Chemical inertness",
+          "3": "Excellent barrier properties",
+          "4": "Lightweight and flexible"
+        }
+      }
+    },
+    "howItWorks": {
+      "title": "How Pyrotame Technology Works",
+      "description": "Our proprietary process integrates graphene nanoparticles into our paint formulation, creating an unprecedented barrier against fire and heat up to 1500°C (2732°F) while maintaining minimal surface temperature transfer.",
+      "steps": {
+        "integration": {
+          "title": "Graphene Integration",
+          "description": "High-quality graphene nanoparticles are precisely integrated into our paint base using advanced dispersion technology."
+        },
+        "barrier": {
+          "title": "Thermal Barrier Formation",
+          "description": "When applied, the paint forms a protective thermal barrier that rapidly dissipates heat and prevents flame penetration."
+        },
+        "protection": {
+          "title": "Fire Protection",
+          "description": "The graphene-enhanced coating provides superior fire resistance, maintaining structural integrity under extreme temperatures."
+        }
+      }
+    },
+    "benefits": {
+      "title": "Advantages of Graphene Technology",
+      "fireResistance": {
+        "title": "Extreme Fire Resistance",
+        "description": "Withstands temperatures up to 1500°C (2732°F) while keeping surface temperatures stable"
+      },
+      "longLasting": {
+        "title": "Long-lasting Protection",
+        "description": "Durable coating that maintains effectiveness over time"
+      },
+      "environmental": {
+        "title": "Environmentally Safe",
+        "description": "Low VOC and environmentally friendly formulation"
+      },
+      "easyApplication": {
+        "title": "Easy Application",
+        "description": "Simple application process with professional results"
+      }
+    },
+    "cta": {
+      "title": "Ready to Experience the Future of Fire Protection?",
+      "description": "Discover how our graphene-enhanced fire-resistant paints can protect your property with cutting-edge technology.",
+      "viewProducts": "View Our Products",
+      "contactExperts": "Contact Our Experts"
+    }
+  },
+  "applications": {
+    "title": "Applications & Use Cases",
+    "subtitle": "Discover how Pyrotame's graphene-enhanced fire-resistant paints provide protection across diverse industries and applications.",
+    "header": {
+      "title": "Applications",
+      "subtitle": "Use Cases",
+      "description": "Discover how Pyrotame's graphene-enhanced fire-resistant paints provide protection across diverse industries and applications."
+    },
+    "benefits": {
+      "title": "Key Benefits"
+    },
+    "video": {
+      "title": "See Pyrotame Applications in Action",
+      "description": "Watch our demonstration videos showcasing real-world applications and the effectiveness of our fire-resistant paint technology."
+    },
+    "cta": {
+      "title": "Find the Right Solution for Your Application",
+      "description": "Our experts can help you determine the best fire-resistant paint solution for your specific application and requirements.",
+      "button1": "Browse Products",
+      "button2": "Consult Our Experts"
+    },
+    "successStories": {
+      "title": "Success Stories",
+      "description": "Real-world applications and proven results across various industries.",
+      "case1": {
+        "title": "High-Rise Office Complex",
+        "description": "A 40-story office building in downtown area upgraded their fire protection system with Pyrotame FR-200 Pro, resulting in a 30% reduction in insurance premiums and full compliance with updated fire safety regulations.",
+        "type": "Commercial Project",
+        "result": "4-hour fire rating achieved"
+      },
+      "case2": {
+        "title": "Chemical Processing Plant",
+        "description": "Industrial facility implemented Pyrotame FR-300 Industrial throughout their processing areas, providing superior protection against chemical fires and extreme temperatures while maintaining operational efficiency.",
+        "type": "Industrial Project",
+        "result": "6-hour extreme protection"
+      }
+    },
+    "categories": {
+      "residential": {
+        "title": "Residential Buildings",
+        "description": "Protect your home with advanced fire-resistant technology",
+        "features": {
+          "0": "Interior and exterior walls",
+          "1": "Escape routes and stairwells",
+          "2": "Garage and storage areas",
+          "3": "Kitchen and utility rooms"
+        },
+        "benefits": "Enhanced safety for families and valuable peace of mind"
+      },
+      "commercial": {
+        "title": "Commercial Properties",
+        "description": "Comprehensive fire protection for business environments",
+        "features": {
+          "0": "Office buildings and complexes",
+          "1": "Retail stores and shopping centers",
+          "2": "Hotels and hospitality venues",
+          "3": "Educational institutions"
+        },
+        "benefits": "Compliance with fire safety regulations and reduced insurance costs"
+      },
+      "industrial": {
+        "title": "Industrial Facilities",
+        "description": "Heavy-duty protection for demanding environments",
+        "features": {
+          "0": "Manufacturing plants",
+          "1": "Chemical processing facilities",
+          "2": "Warehouses and storage",
+          "3": "Power generation plants"
+        },
+        "benefits": "Maximum protection for high-value assets and operations"
+      },
+      "infrastructure": {
+        "title": "Infrastructure",
+        "description": "Critical infrastructure protection and public safety",
+        "features": {
+          "0": "Tunnels and bridges",
+          "1": "Transportation hubs",
+          "2": "Government buildings",
+          "3": "Healthcare facilities"
+        },
+        "benefits": "Public safety and continuity of essential services"
+      },
+      "marine": {
+        "title": "Marine & Offshore",
+        "description": "Specialized protection for marine environments",
+        "features": {
+          "0": "Ships and vessels",
+          "1": "Offshore platforms",
+          "2": "Port facilities",
+          "3": "Marine structures"
+        },
+        "benefits": "Weather-resistant and salt-water tolerant protection"
+      },
+      "aviation": {
+        "title": "Aviation & Aerospace",
+        "description": "High-performance coatings for aviation applications",
+        "features": {
+          "0": "Aircraft hangars",
+          "1": "Airport terminals",
+          "2": "Maintenance facilities",
+          "3": "Control towers"
+        },
+        "benefits": "Lightweight protection that meets aviation standards"
+      }
+    },
+    "labels": {
+      "applications": "Applications:",
+      "keyBenefits": "Key Benefits:"
+    },
+    "success": {
+      "title": "Success Stories",
+      "subtitle": "Real-world applications and proven results across various industries.",
+      "cases": {
+        "office": {
+          "title": "High-Rise Office Complex",
+          "description": "A 40-story office building in downtown area upgraded their fire protection system with Pyrotame FR-200 Pro, resulting in a 30% reduction in insurance premiums and full compliance with updated fire safety regulations.",
+          "type": "Commercial Project",
+          "result": "4-hour fire rating achieved"
+        },
+        "chemical": {
+          "title": "Chemical Processing Plant",
+          "description": "Industrial facility implemented Pyrotame FR-300 Industrial throughout their processing areas, providing superior protection against chemical fires and extreme temperatures while maintaining operational efficiency.",
+          "type": "Industrial Project",
+          "result": "6-hour extreme protection"
+        }
+      }
+    }
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "Pioneering the future of fire safety with revolutionary graphene-enhanced fire-resistant paint technology.",
+    "story": {
+      "title": "Our Story",
+      "paragraph1": "Based in New Jersey, USA, Pyrotame is a cutting-edge nanotechnology and graphene research & development company. Since 2019, we have been conducting advanced research in graphene and nanotechnology projects, revolutionizing the fire safety industry with breakthrough innovations.",
+      "paragraph2": "Our fire-resistant paint technology withstands extreme temperatures up to 1500°C (2732°F) while maintaining the surface temperature of applied areas with minimal heat transfer. Several of our projects involve military applications and remain confidential for security reasons.",
+      "paragraph3": "Today, we're proud to be at the forefront of next-generation fire protection, offering solutions that not only meet but exceed traditional fire safety standards while being environmentally responsible.",
+      "stats": {
+        "founded": "Founded",
+        "projects": "Projects",
+        "countries": "Countries"
+      }
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "To protect lives and property through innovative fire-resistant technology that combines the extraordinary properties of graphene with practical, real-world applications.",
+      "vision": {
+        "title": "Our Vision",
+        "description": "A world where advanced fire protection is accessible, effective, and environmentally sustainable for everyone."
+      }
+    },
+    "values": {
+      "title": "Our Core Values",
+      "subtitle": "The principles that guide everything we do at Pyrotame.",
+      "innovation": {
+        "title": "Innovation",
+        "description": "Continuously pushing the boundaries of material science and fire protection technology."
+      },
+      "safety": {
+        "title": "Safety First",
+        "description": "Prioritizing the protection of lives and property in everything we develop and deliver."
+      },
+      "sustainability": {
+        "title": "Sustainability",
+        "description": "Committed to environmentally responsible solutions that protect both people and planet."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Delivering the highest quality products and services that exceed customer expectations."
+      }
+    },
+    "manufacturing": {
+      "title": "State-of-the-Art Manufacturing",
+      "subtitle": "Our New Jersey facility houses cutting-edge equipment for graphene synthesis and paint formulation, ensuring consistent quality and safety standards.",
+      "facilities": {
+        "cleanRoom": "Clean Room Facility",
+        "chemical": "Chemical Processing",
+        "lab": "Quality Control Lab",
+        "packaging": "Packaging & Storage"
+      },
+      "capabilities": {
+        "manufacturing": {
+          "title": "🏭 Clean Manufacturing",
+          "description": "ISO-certified clean room environment for graphene synthesis and paint formulation with stringent quality controls."
+        },
+        "research": {
+          "title": "🔬 Advanced Research Labs",
+          "description": "State-of-the-art laboratories equipped with electron microscopy, spectroscopy, and thermal analysis equipment."
+        },
+        "environmental": {
+          "title": "♻️ Environmental Safety",
+          "description": "Environmentally responsible manufacturing with zero-waste initiatives and sustainable production practices."
+        }
+      }
+    },
+    "team": {
+      "title": "Our Expert Team",
+      "subtitle": "Leading researchers and industry experts driving innovation in fire safety.",
+      "rd": {
+        "title": "Research & Development",
+        "description": "PhD-level materials scientists and chemical engineers specializing in graphene applications",
+        "specialties": "Materials Science • Chemical Engineering"
+      },
+      "qa": {
+        "title": "Quality Assurance",
+        "description": "Fire safety experts and testing specialists ensuring compliance with international standards",
+        "specialties": "Fire Safety • Testing & Compliance"
+      },
+      "app": {
+        "title": "Application Engineering",
+        "description": "Industry specialists providing technical support and custom solution development",
+        "specialties": "Technical Support • Custom Solutions"
+      }
+    },
+    "certifications": {
+      "title": "Certifications & Recognition",
+      "subtitle": "Industry recognition and compliance certifications.",
+      "innovation": {
+        "title": "Innovation Award",
+        "description": "Fire Safety Technology 2023"
+      },
+      "excellence": {
+        "title": "R&D Excellence",
+        "description": "Materials Science Institute"
+      },
+      "iso": {
+        "title": "ISO Certified",
+        "description": "Quality Management System"
+      },
+      "global": {
+        "title": "Global Standards",
+        "description": "International Compliance"
+      }
+    },
+    "cta": {
+      "title": "Join Us in Shaping the Future of Fire Safety",
+      "description": "Whether you're looking for innovative fire protection solutions or interested in partnering with us, we'd love to hear from you.",
+      "exploreProducts": "Explore Products",
+      "contactUs": "Contact Us"
+    }
+  },
+  "contact": {
+    "title": "Contact Our Experts",
+    "subtitle": "Get in touch with our team to learn more about our fire-resistant paint solutions",
+    "header": {
+      "title": "Contact",
+      "subtitle": "Our Experts",
+      "description": "Get in touch with our team to learn more about our fire-resistant paint solutions and how they can protect your property."
+    },
+    "form": {
+      "title": "Send us a Message",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "company": "Company/Organization",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "firstNamePlaceholder": "Enter your first name",
+      "lastNamePlaceholder": "Enter your last name",
+      "emailPlaceholder": "Enter your email address",
+      "companyPlaceholder": "Enter your company name",
+      "phonePlaceholder": "Enter your phone number",
+      "messagePlaceholder": "Tell us about your project and requirements...",
+      "selectSubject": "Select a subject",
+      "subjects": {
+        "productInquiry": "Product Inquiry",
+        "technicalSupport": "Technical Support",
+        "partnership": "Partnership Opportunities",
+        "quoteRequest": "Quote Request",
+        "general": "General Information"
+      },
+      "submitButton": "Send Message",
+      "required": "Required"
+    },
+    "info": {
+      "title": "Get in Touch",
+      "address": {
+        "title": "Office Address",
+        "line1": "Pyrotame Technologies Inc.",
+        "line2": "116 Village Blvd",
+        "line3": "Suite 200",
+        "line4": "Princeton, NJ 08540",
+        "line5": "United States"
+      },
+      "phone": {
+        "title": "Phone Numbers",
+        "main": "Main Office",
+        "technical": "Technical Support",
+        "sales": "Sales Inquiries"
+      },
+      "email": {
+        "title": "Email Addresses",
+        "general": "General",
+        "sales": "Sales",
+        "support": "Support",
+        "technical": "Technical"
+      },
+      "hours": {
+        "title": "Business Hours",
+        "weekdays": "Monday - Friday",
+        "saturday": "Saturday",
+        "sunday": "Sunday",
+        "closed": "Closed",
+        "timezone": "Local Time Zone"
+      }
+    },
+    "emergency": {
+      "title": "Emergency Technical Support",
+      "description": "For urgent technical issues or fire safety emergencies:",
+      "hotline": "24/7 Emergency Hotline",
+      "note": "Available for critical situations only"
+    },
+    "response": {
+      "title": "Response Times",
+      "general": "General Inquiries",
+      "generalTime": "Within 24 hours",
+      "technical": "Technical Questions",
+      "technicalTime": "Within 4-8 hours",
+      "quote": "Quote Requests",
+      "quoteTime": "Within 2 business days",
+      "emergency": "Emergency Support",
+      "emergencyTime": "Immediate response"
+    },
+    "location": {
+      "title": "Find Our Location",
+      "description": "Visit our state-of-the-art facility in Princeton, New Jersey",
+      "transport": {
+        "driving": "Driving",
+        "drivingInfo": "Free parking available on-site",
+        "transit": "Public Transit",
+        "transitInfo": "NJ Transit accessible",
+        "airport": "Airport",
+        "airportInfo": "45 min from Newark Airport"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Quick answers to common questions about our products and services.",
+      "q1": {
+        "question": "How does graphene improve fire resistance?",
+        "answer": "Graphene's exceptional thermal conductivity and barrier properties create a protective layer that rapidly dissipates heat and prevents flame penetration, significantly improving fire resistance compared to traditional coatings."
+      },
+      "q2": {
+        "question": "What certifications do your products have?",
+        "answer": "Our products meet ASTM standards (E84, E119), are UL listed, and comply with international building codes. We also maintain ISO certifications for quality management."
+      },
+      "q3": {
+        "question": "How long does the fire-resistant coating last?",
+        "answer": "Our graphene-enhanced coatings are designed for long-term durability, typically lasting 10-15 years under normal conditions, with minimal maintenance required."
+      },
+      "q4": {
+        "question": "Can I apply the paint myself?",
+        "answer": "While our paints can be applied using standard techniques, we recommend professional application for optimal performance. We provide training and support for certified applicators."
+      }
+    }
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us",
+    "viewAll": "View All",
+    "readMore": "Read More"
+  }
+}

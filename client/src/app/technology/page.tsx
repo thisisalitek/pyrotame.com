@@ -1,7 +1,12 @@
+"use client"
+
 import { Navigation } from '@/components/navigation'
+import { useTranslation } from '@/hooks/useTranslation'
 import Link from 'next/link'
 
 export default function TechnologyPage() {
+  const { t } = useTranslation()
+
   return (
     <>
       <Navigation />
@@ -10,10 +15,10 @@ export default function TechnologyPage() {
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
-              Graphene <span className="text-pyrotame-blue dark:text-pyrotame-orange">Technology</span>
+              {t('technology.header.title')} <span className="text-pyrotame-blue dark:text-pyrotame-orange"></span>
             </h1>
             <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
-              Revolutionary fire-resistant coating technology powered by graphene - the wonder material of the 21st century.
+              {t('technology.header.description')}
             </p>
           </div>
         </section>
@@ -24,34 +29,34 @@ export default function TechnologyPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
               <div>
                 <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
-                  What is Graphene?
+                  {t('technology.graphene.title')}
                 </h2>
                 <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                  Graphene is a single layer of carbon atoms arranged in a hexagonal lattice. It&apos;s the thinnest material known to mankind, yet it&apos;s 200 times stronger than steel and conducts heat and electricity better than any other material.
+                  {t('technology.graphene.description')}
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-center">
                     <span className="text-pyrotame-blue dark:text-pyrotame-orange text-2xl mr-4">💎</span>
-                    <span className="text-gray-700 dark:text-gray-300">200x stronger than steel</span>
+                    <span className="text-gray-700 dark:text-gray-300">{t('technology.graphene.properties.strength')}</span>
                   </div>
                   <div className="flex items-center">
                     <span className="text-pyrotame-blue dark:text-pyrotame-orange text-2xl mr-4">⚡</span>
-                    <span className="text-gray-700 dark:text-gray-300">Superior thermal conductivity</span>
+                    <span className="text-gray-700 dark:text-gray-300">{t('technology.graphene.properties.conductivity')}</span>
                   </div>
                   <div className="flex items-center">
                     <span className="text-pyrotame-blue dark:text-pyrotame-orange text-2xl mr-4">🔬</span>
-                    <span className="text-gray-700 dark:text-gray-300">Single atom thickness</span>
+                    <span className="text-gray-700 dark:text-gray-300">{t('technology.graphene.properties.thickness')}</span>
                   </div>
                 </div>
               </div>
               <div className="bg-gradient-to-br from-pyrotame-blue to-blue-600 dark:from-pyrotame-orange dark:to-orange-600 rounded-lg p-8 text-white">
-                <h3 className="text-2xl font-bold mb-4">Graphene Properties</h3>
+                <h3 className="text-2xl font-bold mb-4">{t('technology.graphene.properties.title')}</h3>
                 <ul className="space-y-3">
-                  <li>• Exceptional thermal resistance</li>
-                  <li>• Outstanding mechanical strength</li>
-                  <li>• Chemical inertness</li>
-                  <li>• Excellent barrier properties</li>
-                  <li>• Lightweight and flexible</li>
+                  <li>• {t('technology.graphene.properties.list.0')}</li>
+                  <li>• {t('technology.graphene.properties.list.1')}</li>
+                  <li>• {t('technology.graphene.properties.list.2')}</li>
+                  <li>• {t('technology.graphene.properties.list.3')}</li>
+                  <li>• {t('technology.graphene.properties.list.4')}</li>
                 </ul>
               </div>
             </div>
@@ -63,10 +68,10 @@ export default function TechnologyPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
-                How Pyrotame Technology Works
+                {t('technology.howItWorks.title')}
               </h2>
               <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-                Our proprietary process integrates graphene nanoparticles into our paint formulation, creating an unprecedented barrier against fire and heat up to 1500°C (2732°F) while maintaining minimal surface temperature transfer.
+                {t('technology.howItWorks.description')}
               </p>
             </div>
 
@@ -76,10 +81,10 @@ export default function TechnologyPage() {
                   <span className="text-white text-2xl font-bold">1</span>
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">
-                  Graphene Integration
+                  {t('technology.howItWorks.steps.integration.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">
-                  High-quality graphene nanoparticles are precisely integrated into our paint base using advanced dispersion technology.
+                  {t('technology.howItWorks.steps.integration.description')}
                 </p>
               </div>
 
@@ -88,10 +93,10 @@ export default function TechnologyPage() {
                   <span className="text-white text-2xl font-bold">2</span>
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">
-                  Thermal Barrier Formation
+                  {t('technology.howItWorks.steps.barrier.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">
-                  When applied, the paint forms a protective thermal barrier that rapidly dissipates heat and prevents flame penetration.
+                  {t('technology.howItWorks.steps.barrier.description')}
                 </p>
               </div>
 
@@ -100,10 +105,10 @@ export default function TechnologyPage() {
                   <span className="text-white text-2xl font-bold">3</span>
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">
-                  Fire Protection
+                  {t('technology.howItWorks.steps.protection.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">
-                  The graphene-enhanced coating provides superior fire resistance, maintaining structural integrity under extreme temperatures.
+                  {t('technology.howItWorks.steps.protection.description')}
                 </p>
               </div>
             </div>
@@ -115,7 +120,7 @@ export default function TechnologyPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
-                Advantages of Graphene Technology
+                {t('technology.benefits.title')}
               </h2>
             </div>
 
@@ -123,40 +128,40 @@ export default function TechnologyPage() {
               <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
                 <div className="text-4xl mb-4">🔥</div>
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  Extreme Fire Resistance
+                  {t('technology.benefits.fireResistance.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">
-                  Withstands temperatures up to 1500°C (2732°F) while keeping surface temperatures stable
+                  {t('technology.benefits.fireResistance.description')}
                 </p>
               </div>
 
               <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
                 <div className="text-4xl mb-4">⏱️</div>
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  Long-lasting Protection
+                  {t('technology.benefits.longLasting.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">
-                  Durable coating that maintains effectiveness over time
+                  {t('technology.benefits.longLasting.description')}
                 </p>
               </div>
 
               <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
                 <div className="text-4xl mb-4">🌱</div>
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  Environmentally Safe
+                  {t('technology.benefits.environmental.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">
-                  Low VOC and environmentally friendly formulation
+                  {t('technology.benefits.environmental.description')}
                 </p>
               </div>
 
               <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
                 <div className="text-4xl mb-4">🎨</div>
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  Easy Application
+                  {t('technology.benefits.easyApplication.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300">
-                  Simple application process with professional results
+                  {t('technology.benefits.easyApplication.description')}
                 </p>
               </div>
             </div>
@@ -167,23 +172,23 @@ export default function TechnologyPage() {
         <section className="py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
-              Ready to Experience the Future of Fire Protection?
+              {t('technology.cta.title')}
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
-              Discover how our graphene-enhanced fire-resistant paints can protect your property with cutting-edge technology.
+              {t('technology.cta.description')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/products"
                 className="bg-pyrotame-blue hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
               >
-                View Our Products
+                {t('technology.cta.viewProducts')}
               </Link>
               <Link
                 href="/contact"
                 className="border border-pyrotame-blue text-pyrotame-blue hover:bg-pyrotame-blue hover:text-white dark:border-pyrotame-orange dark:text-pyrotame-orange dark:hover:bg-pyrotame-orange dark:hover:text-white px-8 py-3 rounded-lg font-semibold transition-colors"
               >
-                Contact Our Experts
+                {t('technology.cta.contactExperts')}
               </Link>
             </div>
           </div>

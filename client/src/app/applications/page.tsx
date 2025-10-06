@@ -1,73 +1,79 @@
+"use client"
+
 import { Navigation } from '@/components/navigation'
+import { VideoSection } from '@/components/video-section'
+import { useTranslation } from '@/hooks/useTranslation'
 import Link from 'next/link'
 
 export default function ApplicationsPage() {
+  const { t } = useTranslation()
+
   const applications = [
     {
-      title: "Residential Buildings",
-      description: "Protect your home with advanced fire-resistant technology",
+      title: t('applications.categories.residential.title'),
+      description: t('applications.categories.residential.description'),
       features: [
-        "Interior and exterior walls",
-        "Escape routes and stairwells",
-        "Garage and storage areas",
-        "Kitchen and utility rooms"
+        t('applications.categories.residential.features.0'),
+        t('applications.categories.residential.features.1'),
+        t('applications.categories.residential.features.2'),
+        t('applications.categories.residential.features.3')
       ],
-      benefits: "Enhanced safety for families and valuable peace of mind"
+      benefits: t('applications.categories.residential.benefits')
     },
     {
-      title: "Commercial Properties",
-      description: "Comprehensive fire protection for business environments",
+      title: t('applications.categories.commercial.title'),
+      description: t('applications.categories.commercial.description'),
       features: [
-        "Office buildings and complexes",
-        "Retail stores and shopping centers",
-        "Hotels and hospitality venues",
-        "Educational institutions"
+        t('applications.categories.commercial.features.0'),
+        t('applications.categories.commercial.features.1'),
+        t('applications.categories.commercial.features.2'),
+        t('applications.categories.commercial.features.3')
       ],
-      benefits: "Compliance with fire safety regulations and reduced insurance costs"
+      benefits: t('applications.categories.commercial.benefits')
     },
     {
-      title: "Industrial Facilities",
-      description: "Heavy-duty protection for demanding environments",
+      title: t('applications.categories.industrial.title'),
+      description: t('applications.categories.industrial.description'),
       features: [
-        "Manufacturing plants",
-        "Chemical processing facilities",
-        "Warehouses and storage",
-        "Power generation plants"
+        t('applications.categories.industrial.features.0'),
+        t('applications.categories.industrial.features.1'),
+        t('applications.categories.industrial.features.2'),
+        t('applications.categories.industrial.features.3')
       ],
-      benefits: "Maximum protection for high-value assets and operations"
+      benefits: t('applications.categories.industrial.benefits')
     },
     {
-      title: "Infrastructure",
-      description: "Critical infrastructure protection and public safety",
+      title: t('applications.categories.infrastructure.title'),
+      description: t('applications.categories.infrastructure.description'),
       features: [
-        "Tunnels and bridges",
-        "Transportation hubs",
-        "Government buildings",
-        "Healthcare facilities"
+        t('applications.categories.infrastructure.features.0'),
+        t('applications.categories.infrastructure.features.1'),
+        t('applications.categories.infrastructure.features.2'),
+        t('applications.categories.infrastructure.features.3')
       ],
-      benefits: "Public safety and continuity of essential services"
+      benefits: t('applications.categories.infrastructure.benefits')
     },
     {
-      title: "Marine & Offshore",
-      description: "Specialized protection for marine environments",
+      title: t('applications.categories.marine.title'),
+      description: t('applications.categories.marine.description'),
       features: [
-        "Ships and vessels",
-        "Offshore platforms",
-        "Port facilities",
-        "Marine structures"
+        t('applications.categories.marine.features.0'),
+        t('applications.categories.marine.features.1'),
+        t('applications.categories.marine.features.2'),
+        t('applications.categories.marine.features.3')
       ],
-      benefits: "Weather-resistant and salt-water tolerant protection"
+      benefits: t('applications.categories.marine.benefits')
     },
     {
-      title: "Aviation & Aerospace",
-      description: "High-performance coatings for aviation applications",
+      title: t('applications.categories.aviation.title'),
+      description: t('applications.categories.aviation.description'),
       features: [
-        "Aircraft hangars",
-        "Airport terminals",
-        "Maintenance facilities",
-        "Control towers"
+        t('applications.categories.aviation.features.0'),
+        t('applications.categories.aviation.features.1'),
+        t('applications.categories.aviation.features.2'),
+        t('applications.categories.aviation.features.3')
       ],
-      benefits: "Lightweight protection that meets aviation standards"
+      benefits: t('applications.categories.aviation.benefits')
     }
   ]
 
@@ -79,10 +85,10 @@ export default function ApplicationsPage() {
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
-              <span className="text-pyrotame-blue dark:text-pyrotame-orange">Applications</span> & Use Cases
+              <span className="text-pyrotame-blue dark:text-pyrotame-orange">{t('applications.header.title')}</span> & {t('applications.header.subtitle')}
             </h1>
             <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
-              Discover how Pyrotame&apos;s graphene-enhanced fire-resistant paints provide protection across diverse industries and applications.
+              {t('applications.header.description')}
             </p>
           </div>
         </section>
@@ -117,7 +123,7 @@ export default function ApplicationsPage() {
 
                     <div className="border-t border-gray-200 dark:border-gray-600 pt-4">
                       <h4 className="text-sm font-semibold text-gray-900 dark:text-white mb-2">
-                        Key Benefits:
+                        {t('applications.benefits.title')}:
                       </h4>
                       <p className="text-sm text-gray-600 dark:text-gray-300">
                         {application.benefits}
@@ -130,125 +136,76 @@ export default function ApplicationsPage() {
           </div>
         </section>
 
-        {/* Industry Standards */}
-        <section className="py-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
-                Industry Standards & Certifications
-              </h2>
-              <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-                Our products meet and exceed international fire safety standards and certifications.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
-                <div className="text-4xl mb-4">🏅</div>
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  ASTM Standards
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 text-sm">
-                  Meets ASTM E84, E119, and other fire testing standards
-                </p>
-              </div>
-
-              <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
-                <div className="text-4xl mb-4">🔥</div>
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  UL Listed
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 text-sm">
-                  UL certified for fire resistance and safety performance
-                </p>
-              </div>
-
-              <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
-                <div className="text-4xl mb-4">🌍</div>
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  International
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 text-sm">
-                  Complies with international building codes and regulations
-                </p>
-              </div>
-
-              <div className="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-lg text-center">
-                <div className="text-4xl mb-4">🌱</div>
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  Environmental
-                </h3>
-                <p className="text-gray-600 dark:text-gray-300 text-sm">
-                  Green building certified and environmentally compliant
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* Case Studies */}
         <section className="py-20 bg-gray-50 dark:bg-gray-800">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
-                Success Stories
+                {t('applications.successStories.title')}
               </h2>
               <p className="text-xl text-gray-600 dark:text-gray-300">
-                Real-world applications and proven results across various industries.
+                {t('applications.successStories.description')}
               </p>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               <div className="bg-white dark:bg-gray-700 p-8 rounded-lg shadow-lg">
                 <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-                  High-Rise Office Complex
+                  {t('applications.successStories.case1.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 mb-4">
-                  A 40-story office building in downtown area upgraded their fire protection system with Pyrotame FR-200 Pro, resulting in a 30% reduction in insurance premiums and full compliance with updated fire safety regulations.
+                  {t('applications.successStories.case1.description')}
                 </p>
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-gray-500 dark:text-gray-400">Commercial Project</span>
-                  <span className="text-pyrotame-blue dark:text-pyrotame-orange font-semibold">4-hour fire rating achieved</span>
+                  <span className="text-sm text-gray-500 dark:text-gray-400">{t('applications.successStories.case1.type')}</span>
+                  <span className="text-pyrotame-blue dark:text-pyrotame-orange font-semibold">{t('applications.successStories.case1.result')}</span>
                 </div>
               </div>
 
               <div className="bg-white dark:bg-gray-700 p-8 rounded-lg shadow-lg">
                 <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-                  Chemical Processing Plant
+                  {t('applications.successStories.case2.title')}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 mb-4">
-                  Industrial facility implemented Pyrotame FR-300 Industrial throughout their processing areas, providing superior protection against chemical fires and extreme temperatures while maintaining operational efficiency.
+                  {t('applications.successStories.case2.description')}
                 </p>
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-gray-500 dark:text-gray-400">Industrial Project</span>
-                  <span className="text-pyrotame-blue dark:text-pyrotame-orange font-semibold">6-hour extreme protection</span>
+                  <span className="text-sm text-gray-500 dark:text-gray-400">{t('applications.successStories.case2.type')}</span>
+                  <span className="text-pyrotame-blue dark:text-pyrotame-orange font-semibold">{t('applications.successStories.case2.result')}</span>
                 </div>
               </div>
             </div>
           </div>
         </section>
 
+        {/* Video Section */}
+        <VideoSection
+          title={t('applications.video.title')}
+          description={t('applications.video.description')}
+          showApplicationVideos={true}
+        />
+
         {/* CTA Section */}
         <section className="py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-6">
-              Find the Right Solution for Your Application
+              {t('applications.cta.title')}
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-3xl mx-auto">
-              Our experts can help you determine the best fire-resistant paint solution for your specific application and requirements.
+              {t('applications.cta.description')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/products"
                 className="bg-pyrotame-blue hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
               >
-                Browse Products
+                {t('applications.cta.button1')}
               </Link>
               <Link
                 href="/contact"
                 className="border border-pyrotame-blue text-pyrotame-blue hover:bg-pyrotame-blue hover:text-white dark:border-pyrotame-orange dark:text-pyrotame-orange dark:hover:bg-pyrotame-orange dark:hover:text-white px-8 py-3 rounded-lg font-semibold transition-colors"
               >
-                Consult Our Experts
+                {t('applications.cta.button2')}
               </Link>
             </div>
           </div>
