@@ -3,6 +3,7 @@
 import { Navigation } from '@/components/navigation'
 import { useTranslation } from '@/hooks/useTranslation'
 import Link from 'next/link'
+import Image from 'next/image'
 
 export default function AboutPage() {
   const { t } = useTranslation()
@@ -14,6 +15,17 @@ export default function AboutPage() {
         {/* Header */}
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto text-center">
+            {/* Company Logo */}
+            <div className="mb-8">
+              <Image
+                src="/img/logo.jpg"
+                alt="Pyrotame Logo"
+                width={200}
+                height={200}
+                className="mx-auto rounded-md shadow-lg"
+                priority
+              />
+            </div>
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
               {t('about.title')} <span className="text-pyrotame-blue dark:text-pyrotame-orange">Pyrotame</span>
             </h1>

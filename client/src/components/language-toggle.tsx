@@ -7,6 +7,7 @@ import { useTranslation } from '@/hooks/useTranslation'
 const languages = [
   { code: 'en' as const, name: 'English', flag: '🇺🇸' },
   { code: 'ar' as const, name: 'العربية', flag: '🇸🇦' },
+  { code: 'ku' as const, name: 'کوردی', flag: '🏴' },
 ]
 
 export function LanguageToggle() {

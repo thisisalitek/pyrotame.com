@@ -9,8 +9,8 @@
   },
   "hero": {
     "title": "Pyrotame",
-    "subtitle": "Fire-Resistant Paint Technology",
-    "description": "Revolutionary graphene-based fire-resistant coating technology that protects surfaces from extreme heat and flames.",
+    "subtitle": "Fire-Redundant Coating Technology",
+    "description": "Revolutionary graphene-based fire-redundant coating technology that protects surfaces from extreme heat and flames.",
     "viewProducts": "View Products",
     "learnTechnology": "Learn About Technology"
   },
@@ -19,12 +19,12 @@
     "subtitle": "Advanced fire protection with cutting-edge graphene technology",
     "technology": {
       "title": "Advanced Technology",
-      "description": "Revolutionary graphene-based fire-resistant coating technology.",
+      "description": "Revolutionary graphene-based fire-redundant coating technology.",
       "link": "Learn More"
     },
     "products": {
       "title": "Quality Products",
-      "description": "Discover our range of fire-resistant paint solutions.",
+      "description": "Discover our range of fire-redundant coating solutions.",
       "link": "View Products"
     },
     "applications": {
@@ -40,28 +40,40 @@
   },
   "video": {
     "title": "See Pyrotame in Action",
-    "description": "Watch our demonstration videos showcasing the effectiveness of our fire-resistant paint technology.",
+    "description": "Watch our demonstration videos showcasing the effectiveness of our fire-redundant coating technology.",
     "browserNotSupported": "Your browser does not support the video tag.",
     "sections": {
-      "demonstrations": "Fire Resistance Demonstrations",
+      "demonstrations": "Fire Redundant Demonstrations",
       "applications": "Real-World Applications"
     },
     "demonstrations": {
+      "graphene": {
+        "title": "Graphene-Enhanced Polyester Coating",
+        "description": "Advanced graphene technology integrated into polyester coating for enhanced thermal protection and redundant fire safety performance."
+      },
       "cardboard": {
         "title": "Cardboard Protection Test",
-        "description": "Fireproof paint application on cardboard boxes"
+        "description": "Fireproof coating application on cardboard boxes"
       },
       "steel": {
         "title": "Steel Plate Protection",
-        "description": "Fireproof paint application on steel surfaces"
+        "description": "Fireproof coating application on steel surfaces"
       },
       "aluminum": {
         "title": "Aluminium Protection",
-        "description": "Pyrotame paint application on aluminium surfaces"
+        "description": "Pyrotame coating application on aluminium surfaces"
       },
       "aluminumAdvanced": {
         "title": "Advanced Aluminium Test",
-        "description": "Extended Pyrotame paint application on aluminium plate"
+        "description": "Extended Pyrotame coating application on aluminium plate"
+      },
+      "pvc": {
+        "title": "PVC Surface Protection",
+        "description": "Pyrotame coating application on PVC surfaces"
+      },
+      "polyurethane": {
+        "title": "Graphene-Enhanced Two-Component Polyurethane",
+        "description": "Specially produced Graphene additive added to two-component Polyurethane. Usage areas: in catwalks, fire escapes, slab-shaped areas"
       }
     },
     "applications": {
@@ -85,13 +97,13 @@
   },
   "products": {
     "title": "Our Products",
-    "subtitle": "Professional fire-resistant paint solutions for every need",
+    "subtitle": "Professional fire-redundant coating solutions for every need",
     "fr100": {
       "name": "FR-100 Basic",
-      "description": "Entry-level fire-resistant coating for basic protection",
+      "description": "Entry-level fire-redundant coating for basic protection",
       "price": "Starting at $49",
       "features": [
-        "2-hour fire resistance",
+        "2-hour fire redundant",
         "Easy application",
         "Indoor use",
         "Basic coverage"
@@ -102,7 +114,7 @@
       "description": "Professional-grade protection with enhanced durability",
       "price": "Starting at $89",
       "features": [
-        "4-hour fire resistance",
+        "4-hour fire redundant",
         "Weather resistant",
         "Indoor/outdoor use",
         "Extended coverage"
@@ -113,7 +125,7 @@
       "description": "Maximum protection for industrial environments",
       "price": "Starting at $149",
       "features": [
-        "6-hour fire resistance",
+        "6-hour fire redundant",
         "Chemical resistant",
         "Extreme conditions",
         "Maximum coverage"
@@ -124,10 +136,10 @@
   },
   "technology": {
     "title": "Technology",
-    "subtitle": "Revolutionary fire-resistant coating technology powered by graphene - the wonder material of the 21st century.",
+    "subtitle": "Revolutionary fire-redundant coating technology powered by graphene - the wonder material of the 21st century.",
     "header": {
       "title": "Graphene Technology",
-      "description": "Revolutionary fire-resistant coating technology powered by graphene - the wonder material of the 21st century."
+      "description": "Revolutionary fire-redundant coating technology powered by graphene - the wonder material of the 21st century."
     },
     "graphene": {
       "title": "What is Graphene?",
@@ -138,7 +150,7 @@
         "conductivity": "Superior thermal conductivity",
         "thickness": "Single atom thickness",
         "list": {
-          "0": "Exceptional thermal resistance",
+          "0": "Exceptional thermal redundant",
           "1": "Outstanding mechanical strength",
           "2": "Chemical inertness",
           "3": "Excellent barrier properties",
@@ -148,26 +160,26 @@
     },
     "howItWorks": {
       "title": "How Pyrotame Technology Works",
-      "description": "Our proprietary process integrates graphene nanoparticles into our paint formulation, creating an unprecedented barrier against fire and heat up to 1500°C (2732°F) while maintaining minimal surface temperature transfer.",
+      "description": "Our proprietary process integrates graphene nanoparticles into our coating formulation, creating an unprecedented barrier against fire and heat up to 1500°C (2732°F) while maintaining minimal surface temperature transfer.",
       "steps": {
         "integration": {
           "title": "Graphene Integration",
-          "description": "High-quality graphene nanoparticles are precisely integrated into our paint base using advanced dispersion technology."
+          "description": "High-quality graphene nanoparticles are precisely integrated into our coating base using advanced dispersion technology."
         },
         "barrier": {
           "title": "Thermal Barrier Formation",
-          "description": "When applied, the paint forms a protective thermal barrier that rapidly dissipates heat and prevents flame penetration."
+          "description": "When applied, the coating forms a protective thermal barrier that rapidly dissipates heat and prevents flame penetration."
         },
         "protection": {
           "title": "Fire Protection",
-          "description": "The graphene-enhanced coating provides superior fire resistance, maintaining structural integrity under extreme temperatures."
+          "description": "The graphene-enhanced coating provides superior fire redundant, maintaining structural integrity under extreme temperatures."
         }
       }
     },
     "benefits": {
       "title": "Advantages of Graphene Technology",
       "fireResistance": {
-        "title": "Extreme Fire Resistance",
+        "title": "Extreme Fire Redundant",
         "description": "Withstands temperatures up to 1500°C (2732°F) while keeping surface temperatures stable"
       },
       "longLasting": {
@@ -192,22 +204,22 @@
   },
   "applications": {
     "title": "Applications & Use Cases",
-    "subtitle": "Discover how Pyrotame's graphene-enhanced fire-resistant paints provide protection across diverse industries and applications.",
+    "subtitle": "Discover how Pyrotame's graphene-enhanced fire-redundant coatings provide protection across diverse industries and applications.",
     "header": {
       "title": "Applications",
       "subtitle": "Use Cases",
-      "description": "Discover how Pyrotame's graphene-enhanced fire-resistant paints provide protection across diverse industries and applications."
+      "description": "Discover how Pyrotame's graphene-enhanced fire-redundant coatings provide protection across diverse industries and applications."
     },
     "benefits": {
       "title": "Key Benefits"
     },
     "video": {
       "title": "See Pyrotame Applications in Action",
-      "description": "Watch our demonstration videos showcasing real-world applications and the effectiveness of our fire-resistant paint technology."
+      "description": "Watch our demonstration videos showcasing real-world applications and the effectiveness of our fire-redundant coating technology."
     },
     "cta": {
       "title": "Find the Right Solution for Your Application",
-      "description": "Our experts can help you determine the best fire-resistant paint solution for your specific application and requirements.",
+      "description": "Our experts can help you determine the best fire-redundant coating solution for your specific application and requirements.",
       "button1": "Browse Products",
       "button2": "Consult Our Experts"
     },
@@ -320,11 +332,11 @@
   },
   "about": {
     "title": "About",
-    "subtitle": "Pioneering the future of fire safety with revolutionary graphene-enhanced fire-resistant paint technology.",
+    "subtitle": "Pioneering the future of fire safety with revolutionary graphene-enhanced fire-redundant coating technology.",
     "story": {
       "title": "Our Story",
       "paragraph1": "Based in New Jersey, USA, Pyrotame is a cutting-edge nanotechnology and graphene research & development company. Since 2019, we have been conducting advanced research in graphene and nanotechnology projects, revolutionizing the fire safety industry with breakthrough innovations.",
-      "paragraph2": "Our fire-resistant paint technology withstands extreme temperatures up to 1500°C (2732°F) while maintaining the surface temperature of applied areas with minimal heat transfer. Several of our projects involve military applications and remain confidential for security reasons.",
+      "paragraph2": "Our fire-redundant coating technology withstands extreme temperatures up to 1500°C (2732°F) while maintaining the surface temperature of applied areas with minimal heat transfer. Several of our projects involve military applications and remain confidential for security reasons.",
       "paragraph3": "Today, we're proud to be at the forefront of next-generation fire protection, offering solutions that not only meet but exceed traditional fire safety standards while being environmentally responsible.",
       "stats": {
         "founded": "Founded",
@@ -362,7 +374,7 @@
     },
     "manufacturing": {
       "title": "State-of-the-Art Manufacturing",
-      "subtitle": "Our New Jersey facility houses cutting-edge equipment for graphene synthesis and paint formulation, ensuring consistent quality and safety standards.",
+      "subtitle": "Our New Jersey facility houses cutting-edge equipment for graphene synthesis and coating formulation, ensuring consistent quality and safety standards.",
       "facilities": {
         "cleanRoom": "Clean Room Facility",
         "chemical": "Chemical Processing",
@@ -372,7 +384,7 @@
       "capabilities": {
         "manufacturing": {
           "title": "🏭 Clean Manufacturing",
-          "description": "ISO-certified clean room environment for graphene synthesis and paint formulation with stringent quality controls."
+          "description": "ISO-certified clean room environment for graphene synthesis and coating formulation with stringent quality controls."
         },
         "research": {
           "title": "🔬 Advanced Research Labs",
@@ -432,11 +444,11 @@
   },
   "contact": {
     "title": "Contact Our Experts",
-    "subtitle": "Get in touch with our team to learn more about our fire-resistant paint solutions",
+    "subtitle": "Get in touch with our team to learn more about our fire-redundant coating solutions",
     "header": {
       "title": "Contact",
       "subtitle": "Our Experts",
-      "description": "Get in touch with our team to learn more about our fire-resistant paint solutions and how they can protect your property."
+      "description": "Get in touch with our team to learn more about our fire-redundant coating solutions and how they can protect your property."
     },
     "form": {
       "title": "Send us a Message",
@@ -529,20 +541,20 @@
       "title": "Frequently Asked Questions",
       "description": "Quick answers to common questions about our products and services.",
       "q1": {
-        "question": "How does graphene improve fire resistance?",
-        "answer": "Graphene's exceptional thermal conductivity and barrier properties create a protective layer that rapidly dissipates heat and prevents flame penetration, significantly improving fire resistance compared to traditional coatings."
+        "question": "How does graphene improve fire redundant?",
+        "answer": "Graphene's exceptional thermal conductivity and barrier properties create a protective layer that rapidly dissipates heat and prevents flame penetration, significantly improving fire redundant compared to traditional coatings."
       },
       "q2": {
         "question": "What certifications do your products have?",
         "answer": "Our products meet ASTM standards (E84, E119), are UL listed, and comply with international building codes. We also maintain ISO certifications for quality management."
       },
       "q3": {
-        "question": "How long does the fire-resistant coating last?",
+        "question": "How long does the fire-redundant coating last?",
         "answer": "Our graphene-enhanced coatings are designed for long-term durability, typically lasting 10-15 years under normal conditions, with minimal maintenance required."
       },
       "q4": {
-        "question": "Can I apply the paint myself?",
-        "answer": "While our paints can be applied using standard techniques, we recommend professional application for optimal performance. We provide training and support for certified applicators."
+        "question": "Can I apply the coating myself?",
+        "answer": "While our coatings can be applied using standard techniques, we recommend professional application for optimal performance. We provide training and support for certified applicators."
       }
     }
   },

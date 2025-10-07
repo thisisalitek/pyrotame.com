@@ -5,7 +5,6 @@ import { useTranslation } from '@/hooks/useTranslation'
 interface VideoSectionProps {
   title?: string
   description?: string
-  showApplicationVideos?: boolean
 }
 
 interface VideoItem {
@@ -17,8 +16,7 @@ interface VideoItem {
 
 export function VideoSection({
   title,
-  description,
-  showApplicationVideos = true
+  description
 }: VideoSectionProps) {
   const { t } = useTranslation()
 
@@ -29,56 +27,39 @@ export function VideoSection({
   // Fire resistance demonstration videos
   const demonstrationVideos: VideoItem[] = [
     {
-      src: "/videos/fireproof paint application on cardboard boxes.mp4",
+      src: "/videos/specially produced graphene added to polyester..mp4",
+      title: t('video.demonstrations.graphene.title'),
+      description: t('video.demonstrations.graphene.description')
+    },
+    {
+      src: "/videos/fireproof coating application on cardboard boxes.mp4",
       title: t('video.demonstrations.cardboard.title'),
-      description: t('video.demonstrations.cardboard.description'),
-      poster: "/videos/thumbnails/cardboard-test.jpg"
+      description: t('video.demonstrations.cardboard.description')
     },
     {
-      src: "/videos/the fireproof paint (Pyrotame) application on steel plate..mp4",
+      src: "/videos/payrotame Coating application on steel plate.mp4",
       title: t('video.demonstrations.steel.title'),
-      description: t('video.demonstrations.steel.description'),
-      poster: "/videos/thumbnails/steel-test.jpg"
+      description: t('video.demonstrations.steel.description')
     },
     {
-      src: "/videos/pyrotame paint application on aluminium plate.mp4",
+      src: "/videos/fireproof coating application on steel sheet.mp4",
       title: t('video.demonstrations.aluminum.title'),
-      description: t('video.demonstrations.aluminum.description'),
-      poster: "/videos/thumbnails/aluminum-test.jpg"
+      description: t('video.demonstrations.aluminum.description')
     },
     {
-      src: "/videos/payrotame paint application on aluminium plate2.mp4",
+      src: "/videos/pyrotame coating application on aluminium plate.mp4",
       title: t('video.demonstrations.aluminumAdvanced.title'),
-      description: t('video.demonstrations.aluminumAdvanced.description'),
-      poster: "/videos/thumbnails/aluminum-test2.jpg"
-    }
-  ]
-
-  // Application videos
-  const applicationVideos: VideoItem[] = [
-    {
-      src: "/videos/industrial-app.mp4",
-      title: t('video.applications.industrial.title'),
-      description: t('video.applications.industrial.description'),
-      poster: "/videos/thumbnails/industrial-app.jpg"
+      description: t('video.demonstrations.aluminumAdvanced.description')
     },
     {
-      src: "/videos/residential-app.mp4",
-      title: t('video.applications.residential.title'),
-      description: t('video.applications.residential.description'),
-      poster: "/videos/thumbnails/residential-app.jpg"
+      src: "/videos/pyrotame pvc surface application.mp4",
+      title: t('video.demonstrations.pvc.title'),
+      description: t('video.demonstrations.pvc.description')
     },
     {
-      src: "/videos/commercial-app.mp4",
-      title: t('video.applications.commercial.title'),
-      description: t('video.applications.commercial.description'),
-      poster: "/videos/thumbnails/commercial-app.jpg"
-    },
-    {
-      src: "/videos/infrastructure-app.mp4",
-      title: t('video.applications.infrastructure.title'),
-      description: t('video.applications.infrastructure.description'),
-      poster: "/videos/thumbnails/infrastructure-app.jpg"
+      src: "/videos/Specially produced Graphene additive added to two-component Polyurethane.mp4",
+      title: t('video.demonstrations.polyurethane.title'),
+      description: t('video.demonstrations.polyurethane.description')
     }
   ]
 
@@ -89,7 +70,6 @@ export function VideoSection({
         height="400"
         controls
         preload="metadata"
-        poster={video.poster}
         className="w-full bg-black"
         style={{ aspectRatio: '9/16' }}
       >
@@ -127,20 +107,6 @@ export function VideoSection({
             ))}
           </div>
         </div>
-
-        {/* Product Applications - Optional */}
-        {showApplicationVideos && (
-          <div>
-            <h3 className="text-2xl font-semibold text-gray-900 dark:text-white mb-8 text-center">
-              🏗️ {t('video.sections.applications')}
-            </h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {applicationVideos.map((video, index) => (
-                <VideoCard key={index} video={video} />
-              ))}
-            </div>
-          </div>
-        )}
       </div>
     </section>
   )

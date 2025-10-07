@@ -12,21 +12,18 @@ export default function ProductsPage() {
       id: 1,
       name: t('products.fr100.name'),
       description: t('products.fr100.description'),
-      price: t('products.fr100.price'),
       features: t('products.fr100.features')
     },
     {
       id: 2,
       name: t('products.fr200.name'),
       description: t('products.fr200.description'),
-      price: t('products.fr200.price'),
       features: t('products.fr200.features')
     },
     {
       id: 3,
       name: t('products.fr300.name'),
       description: t('products.fr300.description'),
-      price: t('products.fr300.price'),
       features: t('products.fr300.features')
     }
   ]
@@ -78,12 +75,6 @@ export default function ProductsPage() {
                           </li>
                         )}
                       </ul>
-                    </div>
-
-                    <div className="mb-6">
-                      <div className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                        {product.price}
-                      </div>
                     </div>
 
                     <div className="flex space-x-3">

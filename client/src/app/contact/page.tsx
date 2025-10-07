@@ -2,6 +2,7 @@
 
 import { Navigation } from '@/components/navigation'
 import { useTranslation } from '@/hooks/useTranslation'
+import Image from 'next/image'
 
 export default function ContactPage() {
   const { t } = useTranslation()
@@ -13,6 +14,17 @@ export default function ContactPage() {
         {/* Header */}
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto text-center">
+            {/* Company Logo */}
+            <div className="mb-8">
+              <Image
+                src="/img/logo.jpg"
+                alt="Pyrotame Logo"
+                width={200}
+                height={200}
+                className="mx-auto rounded-md shadow-lg"
+                priority
+              />
+            </div>
             <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
               <span className="text-pyrotame-blue dark:text-pyrotame-orange">{t('contact.header.title')}</span> {t('contact.header.subtitle')}
             </h1>
@@ -96,7 +108,7 @@ export default function ContactPage() {
                       type="tel"
                       id="phone"
                       name="phone"
-                      className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-pyrotame-blue dark:focus:ring-pyrotame-orange focus:border-transparent dark:bg-gray-700 dark:text-white"
+                      className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-pyrotame-blue dark:focus:ring-pyrotame-orange focus:border-transparent dark:bg-gray-700 dark:text-white dir-ltr"
                       placeholder={t('contact.form.phonePlaceholder')}
                     />
                   </div>
@@ -177,9 +189,9 @@ export default function ContactPage() {
                           {t('contact.info.phone.title')}
                         </h3>
                         <p className="text-gray-600 dark:text-gray-300">
-                          {t('contact.info.phone.main')}: +1 (813) 590-2625<br />
-                          {t('contact.info.phone.technical')}: +1 (813) 590-2625<br />
-                          {t('contact.info.phone.sales')}: +1 (813) 590-2625
+                          {t('contact.info.phone.main')}: <span className="dir-ltr inline-block">+1 (813) 590-2625</span><br />
+                          {t('contact.info.phone.technical')}: <span className="dir-ltr inline-block">+1 (813) 590-2625</span><br />
+                          {t('contact.info.phone.sales')}: <span className="dir-ltr inline-block">+1 (813) 590-2625</span>
                         </p>
                       </div>
                     </div>
@@ -220,34 +232,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                {/* Emergency Contact */}
-                <div className="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 p-6 rounded-lg">
-                  <h3 className="text-lg font-semibold text-red-800 dark:text-red-200 mb-3">
-                    🚨 {t('contact.emergency.title')}
-                  </h3>
-                  <p className="text-red-700 dark:text-red-300 mb-2">
-                    {t('contact.emergency.description')}
-                  </p>
-                  <p className="text-red-800 dark:text-red-200 font-semibold">
-                    {t('contact.emergency.hotline')}: +1 (813) 590-2625
-                  </p>
-                  <p className="text-sm text-red-600 dark:text-red-400 mt-2">
-                    {t('contact.emergency.note')}
-                  </p>
-                </div>
 
-                {/* Response Time */}
-                <div className="bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 p-6 rounded-lg">
-                  <h3 className="text-lg font-semibold text-green-800 dark:text-green-200 mb-3">
-                    📋 {t('contact.response.title')}
-                  </h3>
-                  <ul className="space-y-2 text-green-700 dark:text-green-300">
-                    <li>• {t('contact.response.general')}: {t('contact.response.generalTime')}</li>
-                    <li>• {t('contact.response.technical')}: {t('contact.response.technicalTime')}</li>
-                    <li>• {t('contact.response.quote')}: {t('contact.response.quoteTime')}</li>
-                    <li>• {t('contact.response.emergency')}: {t('contact.response.emergencyTime')}</li>
-                  </ul>
-                </div>
               </div>
             </div>
           </div>

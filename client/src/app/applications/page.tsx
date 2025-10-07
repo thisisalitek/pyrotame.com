@@ -182,7 +182,7 @@ export default function ApplicationsPage() {
         <VideoSection
           title={t('applications.video.title')}
           description={t('applications.video.description')}
-          showApplicationVideos={true}
+
         />
 
         {/* CTA Section */}

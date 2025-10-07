@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useState, useEffect, ReactNode } from 'react'
 
-type Language = 'en' | 'ar'
+type Language = 'en' | 'ar' | 'ku'
 type Translations = Record<string, any>
 
 interface TranslationContextType {
@@ -16,20 +16,23 @@ const TranslationContext = createContext<TranslationContextType | undefined>(und
 
 let translations: Record<Language, Translations> = {
   en: {},
-  ar: {}
+  ar: {},
+  ku: {}
 }
 
 // Load translations immediately
 async function loadTranslations() {
   try {
     console.log('Loading translations...')
-    const [enModule, arModule] = await Promise.all([
+    const [enModule, arModule, kuModule] = await Promise.all([
       import('@/i18n/en.json'),
-      import('@/i18n/ar.json')
+      import('@/i18n/ar.json'),
+      import('@/i18n/ku.json')
     ])
 
     translations.en = enModule.default
     translations.ar = arModule.default
+    translations.ku = kuModule.default
     console.log('Translations loaded:', translations)
     return true
   } catch (error) {
@@ -47,7 +50,7 @@ export function TranslationProvider({ children }: TranslationProviderProps) {
   const [language, setLanguage] = useState<Language>(() => {
     if (typeof window !== 'undefined') {
       const savedLanguage = localStorage.getItem('pyrotame-language') as Language
-      return savedLanguage && ['en', 'ar'].includes(savedLanguage) ? savedLanguage : 'en'
+      return savedLanguage && ['en', 'ar', 'ku'].includes(savedLanguage) ? savedLanguage : 'en'
     }
     return 'en'
   })
@@ -65,7 +68,8 @@ export function TranslationProvider({ children }: TranslationProviderProps) {
   // Apply saved language settings on mount
   useEffect(() => {
     if (typeof document !== 'undefined') {
-      document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
+      // Kurdish and Arabic use RTL direction
+      document.documentElement.dir = (language === 'ar' || language === 'ku') ? 'rtl' : 'ltr'
       document.documentElement.lang = language
     }
   }, [language])
@@ -79,9 +83,9 @@ export function TranslationProvider({ children }: TranslationProviderProps) {
       localStorage.setItem('pyrotame-language', newLanguage)
     }
 
-    // Update document direction for Arabic
+    // Update document direction for Arabic and Kurdish
     if (typeof document !== 'undefined') {
-      document.documentElement.dir = newLanguage === 'ar' ? 'rtl' : 'ltr'
+      document.documentElement.dir = (newLanguage === 'ar' || newLanguage === 'ku') ? 'rtl' : 'ltr'
       document.documentElement.lang = newLanguage
     }
   }
