@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utility for forcing LTR direction on specific elements */
+.dir-ltr {
+  direction: ltr;
+  text-align: left;
+}
